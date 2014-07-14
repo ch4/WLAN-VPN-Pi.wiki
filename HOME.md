@@ -15,5 +15,7 @@ Hardware Requirements: Apart from a Raspberry Pi, a USB Wi-Fi dongle is necessar
 
 For other chipsets, other hostapd executables might be required. **Important: Currently, this project uses a precompiled hostapd binary from Dave Conroy. For details [see here](http://www.daveconroy.com/turn-your-raspberry-pi-into-a-wifi-hotspot-with-edimax-nano-usb-ew-7811un-rtl8188cus-chipset/)**.
 
+Other Requirements: Key and certificate files obtained from a public or private OpenVPN server service.
+
 Next Page: [Installation instructions](https://github.com/martinsauter/WLAN-VPN-Pi/wiki/Installation)
 
