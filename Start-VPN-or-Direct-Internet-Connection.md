@@ -11,7 +11,7 @@ This 'stop' command removes a VPN tunnel if it exists and activates a direct NAT
 
 The VPN tunnel can be started either directly after booting while no Internet connectivity is bridged to wlan0 or after issuing the stop command discussed above. The later might be necessary in a hotel scenario where the hotel requires a guest to log-in to their Wi-Fi first before Internet access is granted. 
 
-The VPN tunnel establishment requires the following VPN configuration files that have to be obtained from the VPN Service provider:
+The VPN tunnel establishment requires a number of VPN configuration files that have to be obtained from the VPN Service provider: 
 
 `ca.crt`
 
@@ -25,8 +25,21 @@ Optional (see below):
 
 `pwd.txt`
 
-The first three files will be used by all VPN Service providers. The filenames might be different, so either adapt them or change the `/etc/openvpn/client.conf` configuraiton file accordingly. 
+
+These have to be copied to `/etc/openvpn`. Afterward, they have to be made read/write only to root:
+
+`sudo chmod 600 /etc/openvpn/*`
+
+The OpenVPN client of this project has been pre-configured for the VPN server configuration described in [this post](http://readwrite.com/2014/04/10/raspberry-pi-vpn-tutorial-server-secure-web-browsing). Public VPN servers might use different encryption settings and keys which requires changes to the local OpenVPN client configuration file.
+
+The first three files are used by all VPN service providers. The filenames might be different, so either adapt them or change the `/etc/openvpn/client.conf` configuration file accordingly. 
 
 If the VPN service provider does not issue a `ta.key` file, remove it from the `client.conf` configuration file. 
 
-Some VPN service providers password protect the client key. If this is the case, put the password in `pwd.txt` so the OpenVPN client deamon can read it automatically.
+Some VPN service providers password protect the client key. If this is the case, put the password in `pwd.txt` so the OpenVPN client daemon can read it automatically.
+
+Once all of these things are in place, the OpenVPN client can be started as follows:
+
+`sudo ./start-vpn.sh`
+
+After a few seconds, `ifconfig` should show the tunnel interface `tun0`. Details of the tunnel establishment can be queried via `cat /var/log/syslog`.
