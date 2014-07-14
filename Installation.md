@@ -19,6 +19,18 @@ Open an ssh shell window to the Raspberry Pi and start installation with the fol
 
 The script will now download all required packages from the Raspberry Pi and Debian repository and copy/paste configuration files in place. Also, it will download a pre-compiled binary of the hostapd binary that provides access point functionality as described [here](https://github.com/martinsauter/WLAN-VPN-Pi/wiki).
 
-Once the script is done, it outputs the network configuration of the Wi-Fi access point such as the SSID and the password. Note these down and then reboot the Raspberry Pi. Disconnect the Ethernet port and use the Wi-Fi access point now provided by the Pi.
+Once the script is done, it outputs the network configuration of the Wi-Fi access point such as the SSID and the password.
+
+###Configure Backhaul connectivity
+
+Connectivity to the Internet after reboot is either established over eth0 or wlan1 if a second Wi-Fi USB stick is used. If the Ethernet port is used no additional configuration is needed. If wlan1 is used, it is necessary to configure the Wi-Fi interface as follows:
+
+`sudo nano /etc/wpa_supplication/wpa_supplicant.conf`
+
+In the configuration file, enter the SSID and password.
+
+Once done, disconnect eth0, connect eth0 to the Internet if wlan1 is not used and reboot the Raspberry Pi for the changes to come into effect. 
+
+###Establishing Internet Connectivity
 
 Note: By default, Internet connectivity is blocked for security reasons and has to be activated first. How this is done is described on [the next page](https://github.com/martinsauter/WLAN-VPN-Pi/wiki/Start-VPN-or-Direct-Internet-Connection).
