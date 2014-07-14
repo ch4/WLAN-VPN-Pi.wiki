@@ -13,7 +13,7 @@ Hardware Requirements: Apart from a Raspberry Pi, a USB Wi-Fi dongle is necessar
 
 * EDIMAX EW-7811UN
 
-For other chipsets, other hostapd executables might be required. **Important: Currently, this project uses a precompiled hostapd binary from Dave Conroy. For details [see here](http://www.daveconroy.com/turn-your-raspberry-pi-into-a-wifi-hotspot-with-edimax-nano-usb-ew-7811un-rtl8188cus-chipset/)**
+For other chipsets, other hostapd executables might be required. **Important: Currently, this project uses a precompiled hostapd binary from Dave Conroy. For details [see here](http://www.daveconroy.com/turn-your-raspberry-pi-into-a-wifi-hotspot-with-edimax-nano-usb-ew-7811un-rtl8188cus-chipset/)**.
 
-Next Page: Installation Instructions
+Next Page: [Installation instructions](https://github.com/martinsauter/WLAN-VPN-Pi/wiki/Installation)
 
