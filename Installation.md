@@ -27,7 +27,7 @@ Connectivity to the Internet after reboot is either established over eth0 or wla
 
 `sudo nano /etc/wpa_supplication/wpa_supplicant.conf`
 
-In the configuration file, enter the SSID and password for a WPA2 encrypted connection. Other configuration options (e.g. for unencrypted hotel Wi-Fis can be found[here](https://github.com/martinsauter/WLAN-VPN-Pi/wiki/WPA-Configuration).
+In the configuration file, enter the SSID and password for a WPA2 encrypted connection. Other configuration options (e.g. for unencrypted hotel Wi-Fis can be found [here](https://github.com/martinsauter/WLAN-VPN-Pi/wiki/WPA-Configuration).
 
 Once done, disconnect eth0, connect eth0 to the Internet if wlan1 is not used and reboot the Raspberry Pi for the changes to come into effect. 
 
