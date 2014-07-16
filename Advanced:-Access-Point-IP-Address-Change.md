@@ -21,6 +21,7 @@ default-lease-time 600;
 max-lease-time 7200;
 option domain-name "local";
 option domain-name-servers 10.250.250.1;
+}
 
 ### /etc/ssh/sshd_config
 
@@ -29,6 +30,5 @@ Port 22
 # Use these options to restrict which interfaces/protocols sshd will bind to
 #ListenAddress ::
 ListenAddress 10.250.250.1
-}
 
 ```
