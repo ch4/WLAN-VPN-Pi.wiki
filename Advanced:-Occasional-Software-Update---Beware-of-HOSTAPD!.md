@@ -6,7 +6,7 @@ Update the kernel:
 sudo rpi-update
 ```
 
-Update the sofware packages:
+Update the software packages:
 
 ```
 sudo apt-get update && sudo apt-get upgrade.
