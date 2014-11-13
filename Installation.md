@@ -6,8 +6,8 @@ Before proceeding, update Raspian as follows:
 
 Once done copy the following to files to the Raspberry Pi:
 
-* [wifipi.tar](https://github.com/martinsauter/WLAN-VPN-Pi/blob/master/wifipi.tar)
-* [Wi-Fi-Pi-install-script.sh](https://github.com/martinsauter/WLAN-VPN-Pi/blob/master/Wi-Fi-Pi-install-script.sh)
+* [wifipi.tar](https://github.com/martinsauter/WLAN-VPN-Pi/raw/master/wifipi.tar)
+* [Wi-Fi-Pi-install-script.sh](https://raw.githubusercontent.com/martinsauter/WLAN-VPN-Pi/master/Wi-Fi-Pi-install-script.sh)
 
 Open an ssh shell window to the Raspberry Pi and start installation with the following commands: 
 
