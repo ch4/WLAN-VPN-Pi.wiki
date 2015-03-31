@@ -1,5 +1,9 @@
 For installation use a freshly installed Raspian image on a Raspberry Pi. This project has been successfully tested with Raspian Wheezy build date 2014-06-20. To keep things simple at this point, the OpenVPN credentials are not yet installed. This will be done in a subsequent step.
 
+Initial step with a new Raspian Image:
+
+Use `sudo raspi-config` to expand the file system, to set timezone options, etc.
+
 Before proceeding, update Raspian as follows:
 
 `sudo apt-get update && sudo apt-get upgrade`
