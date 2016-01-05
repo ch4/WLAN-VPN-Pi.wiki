@@ -4,9 +4,9 @@ Initial step with a new Raspian Image:
 
 Use `sudo raspi-config` to expand the file system, to set timezone options, etc.
 
-Before proceeding, update Raspian as follows:
+Reboot
 
-`sudo apt-get update && sudo apt-get upgrade`
+(Note: no update/upgrade of the packages necessary afterward, will be done by the script below)
 
 Once done copy the following to files to the Raspberry Pi:
 
