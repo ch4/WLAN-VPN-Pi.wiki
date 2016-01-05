@@ -26,6 +26,10 @@ The script will now download all required packages from the Raspberry Pi and Deb
 
 Once the script is done, it outputs the network configuration of the Wi-Fi access point such as the SSID and the password.
 
+Reboot
+
+**IMPORTANT**: After the reboot it's not possible anymore to ssh into the Raspi via the Ethernet interface for security reasons (as this interface is now backhaul and there should be no SSH access from the backhaul). Therefore you MUST use the Wi-Fi "Pi_AP" to connect!
+
 ###Configure Backhaul connectivity
 
 Connectivity to the Internet after reboot is either established over eth0 or wlan1 if a second Wi-Fi USB stick is used. If the Ethernet port is used no additional configuration is needed. If wlan1 is used, it is necessary to configure the Wi-Fi interface as follows:
