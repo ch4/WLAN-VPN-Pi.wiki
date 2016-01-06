@@ -12,6 +12,8 @@ Update the software packages:
 sudo apt-get update && sudo apt-get upgrade.
 ```
 
+**Note: The text below only applies to versions before v1.4. Beginning with v1.4 the HOSTAPD package is blocked from updating thus preventing accidental update of the hostapd binary which would remove the special hostapd binary for the Wifi USB stick.**
+
 IMPORTANT: If the software update wants to replace HOSTAPD, the Wi-Fi Access Point functionality will be broken as soon as the package is updated and the service restarted. In this case let the update process finish even if the rest of the process can't be monitored (due to the ssh over Wi-Fi link being interrupted). Afterward, insert the SD card into a PC and do the following:
 
 1. Go to the mount point of the SD card volume that contains the root partition of the Raspi installation
