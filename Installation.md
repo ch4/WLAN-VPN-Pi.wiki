@@ -42,4 +42,4 @@ Once done, disconnect eth0, connect eth0 to the Internet if wlan1 is not used an
 
 ###Establishing Internet Connectivity
 
-Note: By default, Internet connectivity is blocked for security reasons and has to be activated first. How this is done is described on [the next page](https://github.com/martinsauter/WLAN-VPN-Pi/wiki/Start-VPN-or-Direct-Internet-Connection).
+By default, Internet connectivity is established over the OpenVPN tunnel interface. After installation, however, the tunnel interface is not yet in operation as the OpenVPN configuration is not yet complete. As a consequence, Internet connectivity is blocked. Configuring OpenVPN or enabling Internet connectivity without an OpvenVPN tunnel is described on [the next page](https://github.com/martinsauter/WLAN-VPN-Pi/wiki/Start-VPN-or-Direct-Internet-Connection).
