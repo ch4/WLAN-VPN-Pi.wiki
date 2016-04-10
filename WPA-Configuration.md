@@ -3,7 +3,7 @@ The WPA configuration for the Wi-Fi backhaul link (in client mode) is configured
 ```
 network={
         ssid="PUT-SSID_HERE"
-        key_mgmt=NONE`
+        key_mgmt=NONE
 }
 ```
 Other examples can be found [here.](http://www.lsi.upc.edu/lclsi/Manuales/wireless/files/wpa_supplicant.conf)
