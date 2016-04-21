@@ -1,7 +1,7 @@
-After booting, connectivity to the Internet over the Wi-Fi access point (wlan0 interface) via Ethernet (eth0) or a second Wi-Fi USB stick (wlan1 interface) is blocked for security reasons. It can be started as follows:
+After booting, connectivity to the Internet over the Wi-Fi access point (wlan0 interface) via Ethernet (eth0) or a second Wi-Fi USB stick (wlan1 interface) is blocked for security reasons if the VPN tunnel can't be brought up (which would be the case if the VPN is not configured or a hotel landing page that has to be confirmed first prevents the tunnel establishment.
 
 ###Direct Internet Connection
-For a first test, try a direct Internet connection without the VPN tunnel first. SSH to the Raspberry Pi and issue the following command:
+For a first test or to interact with a hotel landing page, try a direct Internet connection without the VPN tunnel first. SSH to the Raspberry Pi and issue the following command:
 
 `sudo ./stop-vpn-common.sh`
 
