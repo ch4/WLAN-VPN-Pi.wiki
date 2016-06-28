@@ -1,4 +1,4 @@
-For installation use a freshly installed Raspian image on a Raspberry Pi. This project has been successfully tested with Raspian Wheezy build date 2014-06-20. To keep things simple at this point, the OpenVPN credentials are not yet installed. This will be done in a subsequent step.
+For installation use a freshly installed Raspian image on a Raspberry Pi. This project has been successfully tested with Raspbian Wheezy build date 2014-06-20 and also with the 2016 Raspbian and Raspbian mini based on Debian Jessie. To keep things simple at this point, the OpenVPN credentials are not yet installed. This will be done in a subsequent step.
 
 Initial step with a new Raspian Image:
 
