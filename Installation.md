@@ -18,7 +18,7 @@ Open an ssh shell window to the Raspberry Pi and start installation with the fol
 **IMPORTANT**: Make sure the command is issued on the Raspberry Pi and NOT on the local machine as a lot of network related configuration files are changed. 
 
 ```
-chmod 700 Wi-Fi-Pi-install-script
+chmod 700 Wi-Fi-Pi-install-script.sh
 sudo ./Wi-Fi-Pi-install-script.sh
 ```
 
