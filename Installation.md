@@ -4,10 +4,12 @@ Initial step with a new Raspian Image:
 
 **IMPORTANT: Ensure you have a kernel version <=4.1 on the Raspberry Pi as it has been detected that in Kernel version 4.4 hostapd functionality is broken. A temporary fix, in case you have a kernel version >4.1 and the Wifi access point does not work is to downgrade to an older kernel. This can be done as follows:**
 
+```
 sudo apt-get update
-apt-get ****install rpi-update
+apt-get install rpi-update
 sudo rpi-update 33a6707cf1c96b8a2b5dac2ac9dead590db9fcaa
 reboot
+```
 
 Use `sudo raspi-config` to expand the file system, to set timezone options, etc.
 
