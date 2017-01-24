@@ -1,8 +1,20 @@
+**Raspberry Pi 3: **
+
+For installation use an up to date Raspbian Jessie image, preferably the "Lite" version as the graphical user interface is not needed.
+
+***
+
+**Raspberry 1/2 ONLY:**
+
 For installation use the following Raspian image on a Raspberry Pi:
 
 http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2016-03-18/
 
 Newer images break the Access Point functionality for a so far unknown reason. Therefore make sure you only use this version and DO NOT use rpi-update to get a newer kernel as this will break things again. 
+
+
+***
+
 
 To keep things simple at this point, the OpenVPN credentials are not yet installed. This will be done in a subsequent step.
 
@@ -25,10 +37,15 @@ Open an ssh shell window to the Raspberry Pi and start installation with the fol
 
 ```
 chmod 700 Wi-Fi-Pi-install-script.sh
+   or
+chmod 700 Wi-Fi-Pi-install-script-Pi-3.sh
+
 sudo ./Wi-Fi-Pi-install-script.sh
+   or
+sudo ./Wi-Fi-Pi-install-script-Pi-3.sh
 ```
 
-The script will now download all required packages from the Raspberry Pi and Debian repository and copy/paste configuration files in place. Also, it will download a pre-compiled binary of the hostapd binary that provides access point functionality as described [here](https://github.com/martinsauter/WLAN-VPN-Pi/wiki).
+The script will now download all required packages from the Raspberry Pi and Debian repository and copy/paste configuration files in place. In case of the Raspberry Pi 1/2, it will download a pre-compiled binary of the hostapd binary that provides access point functionality as described [here](https://github.com/martinsauter/WLAN-VPN-Pi/wiki).
 
 Once the script is done, it outputs the network configuration of the Wi-Fi access point such as the SSID and the password.
 
