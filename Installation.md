@@ -1,4 +1,4 @@
-**Raspberry Pi 3: **
+**Raspberry Pi 3:**
 
 For installation use an up to date Raspbian Jessie image, preferably the "Lite" version as the graphical user interface is not needed.
 
