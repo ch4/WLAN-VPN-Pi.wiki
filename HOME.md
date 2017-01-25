@@ -13,7 +13,7 @@ Hardware Requirements: A Raspberry Pi 1/2 with a separate USB Wi-Fi dongle or a 
 
 **For the Raspberry Pi 3**, the hostapd that is shipped in the Raspbian repositories is used. 
 
-**For the Raspberry 1/2** with an external Wi-Fi USB dongle, this project uses a hostapd executable that was compiled for the Realtek RTL8188CUS chipset. The following devices have been checked for compatibility:
+**For the Raspberry Pi 1/2** that requires an external Wi-Fi USB dongle, this project uses a hostapd executable that was compiled for the Realtek RTL8188CUS chipset. The following devices have been checked for compatibility:
 
 * EDIMAX EW-7811UN
 
