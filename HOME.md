@@ -11,7 +11,9 @@ OpenVPN in client mode is used for creating the tunnel to an OpenVPN server some
 
 Hardware Requirements: A Raspberry Pi 1/2 with a separate USB Wi-Fi dongle or a Raspberry Pi 3 with built-in Wifi. If Wi-Fi is used as a backhaul, an (additional) Wi-Fi USB dongle is required. 
 
-For the Raspberry Pi 3, the hostapd that is shipped in the Raspbian repositories is used. For the Raspberry 1/2 with an external Wi-Fi USB dongle, this project uses a hostapd executable that was compiled for the Realtek RTL8188CUS chipset. The following devices have been checked for compatibility:
+**For the Raspberry Pi 3**, the hostapd that is shipped in the Raspbian repositories is used. 
+
+**For the Raspberry 1/2** with an external Wi-Fi USB dongle, this project uses a hostapd executable that was compiled for the Realtek RTL8188CUS chipset. The following devices have been checked for compatibility:
 
 * EDIMAX EW-7811UN
 
